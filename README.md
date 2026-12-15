@@ -19,22 +19,21 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 About Me - A Lifelong Learner
 
 ```yaml
 name:        Manoj S
-role:        Aspiring Application Security Learner
+currently:   Improving Knowledge in AppSec, Web Applications, Bug Bounty
 studying:    MCA (2025-2027) @ Dayananda Sagar University, Bengaluru
-focus:       Web App & API security testing, VAPT, Application Security
+focus:       Web App & API Pentesting, VAPT, Application Security
 frameworks:  OWASP Top 10, OWASP API Security Top 10
-currently:   Learning AppSec, Bug Bounty, Open for Global Opportunities
 interests:   VAPT, Bug Bounty, Secure Code Review, CTFs, Web Hacking
 ```
 
-- 🔍 I find and report **IDOR/BOLA, broken auth, JWT flaws, SQLi, XSS, SSRF, CSRF** and business logic bugs
-- 📝 I document findings as clear, risk-prioritised reports with remediation steps
-- 🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, Scoring 2,700 pts
-- 🎯 **TryHackMe:** Top 5%, 50+ rooms completed, 187 Day Streak
+🔍 I find and report **IDOR/BOLA, broken auth, JWT flaws, SQLi, XSS, SSRF, CSRF** and business logic bugs
+📝 I document findings as clear, risk-prioritised reports with remediation steps
+🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, Scoring 2,700 pts
+🎯 **TryHackMe:** Top 5%, 50+ rooms completed, 187 Day Streak
 
 ---
 
