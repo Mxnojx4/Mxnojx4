@@ -30,10 +30,10 @@ frameworks:  OWASP Top 10, OWASP API Security Top 10
 interests:   VAPT, Bug Bounty, Secure Code Review, CTFs, Web Hacking
 ```
 
-🔍 I find and report **IDOR/BOLA, broken auth, JWT flaws, SQLi, XSS, SSRF, CSRF** and business logic bugs
-📝 I document findings as clear, risk-prioritised reports with remediation steps
-🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, Scoring 2,700 pts
-🎯 **TryHackMe:** Top 5%, 50+ rooms completed, 187 Day Streak
+- 🔍 I find and report **IDOR/BOLA, broken auth, JWT flaws, SQLi, XSS, SSRF, CSRF** and business logic bugs
+- 📝 I document findings as clear, risk-prioritised reports with remediation steps
+- 🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, Scoring 2,700 pts
+- 🎯 **TryHackMe:** Top 5%, 50+ rooms completed, 187 Day Streak
 
 ---
 
@@ -78,7 +78,7 @@ interests:   VAPT, Bug Bounty, Secure Code Review, CTFs, Web Hacking
 
 ## 🧪 Practice & Learning
 
-`TryHackMe` · `Hack The Box` · `PortSwigger Web Security Academy` · `Root-Me` · `Hack The Site`
+**TryHackMe** · **Hack The Box** · **PortSwigger Web Security Academy** · **Root-Me** · **Hack The Box**
 
 📚 Certifications: **CSCU** (EC-Council) · **Junior Penetration Tester** path (TryHackMe) · Cybersecurity Professional Training (TheCyberHost)
 
