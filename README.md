@@ -1,6 +1,9 @@
-<!-- Animated header -->
+<!-- Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:38C2FF&height=210&section=header&text=Manoj%20Beeresh%20S&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Application%20Security%20%7C%20AI%20%26%20Automation&descAlignY=58&descSize=17" width="100%" alt="header" />
+  <img src="assets/banner.png" width="100%" alt="banner" />
+
+  <h1>Manoj Beeresh S</h1>
+  <b>Application Security &nbsp;|&nbsp; AI &amp; Automation</b>
 
   <a href="https://github.com/Mxnojx4">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38C2FF&center=true&vCenter=true&width=720&height=45&lines=Open+for+Global+Opportunities!;OWASP+Top+10+%7C+Burp+Suite+%7C+ZAP;Building+recon+%26+SIEM+tooling+in+Python;MCA+@+Dayananda+Sagar+University" alt="typing" />
