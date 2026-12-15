@@ -2,7 +2,7 @@
 <div align="center">
   <img src="assets/banner.png" width="100%" alt="banner" />
 
-  <h1>Hey, Im Manoj👋</h1>
+  <h1>Hey, I'm Manoj👋</h1>
   <b>Application Security &nbsp;|&nbsp; AI &amp; Automation</b>
 
   <a href="https://github.com/Mxnojx4">
