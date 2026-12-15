@@ -35,25 +35,9 @@ interests:   VAPT, Bug Bounty, Secure Code Review
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Knowledge & Skills
 
-**Languages & Platforms**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,aws,docker,linux,kali,git,postman&theme=dark" />
-</p>
-
-**Security Tooling**
-
-<p>
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLmap-1a1a1a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FFUF-1a1a1a?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Semgrep-3DDC84?style=for-the-badge&logoColor=black" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
-</p>
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&color=000000) ![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&color=000000) ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&color=000000) ![SQLmap](https://img.shields.io/badge/SQLmap-E34F26?style=for-the-badge&logo=sqlite&color=000000) ![FFUF](https://img.shields.io/badge/FFUF-00ADD8?style=for-the-badge&logo=gnometerminal&color=000000) ![Semgrep](https://img.shields.io/badge/Semgrep-2BC4A5?style=for-the-badge&logo=semgrep&color=000000) ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&color=000000) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&color=000000) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&color=000000) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&color=000000) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&color=000000) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&color=000000) ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&color=000000) ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&color=000000) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&color=000000) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&color=000000) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&color=000000) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&color=000000) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&color=000000) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows11&color=000000)
 
 ---
 
