@@ -1,24 +1,105 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=38C2FF&center=true&vCenter=true&width=600&lines=Hi!+I'm+Manoj+👋;MCA+Student+%7C+Developer;Learning+Security+%26+Web+Dev" alt="Typing SVG" />
-</h1>
+<!-- Animated header -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:38C2FF&height=210&section=header&text=Manoj%20Beeresh%20S&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Application%20Security%20%7C%20AI%20%26%20Automation&descAlignY=58&descSize=17" width="100%" alt="header" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <a href="https://github.com/Mxnojx4">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=38C2FF&center=true&vCenter=true&width=720&height=45&lines=Web+%26+API+Security+Tester;OWASP+Top+10+%7C+Burp+Suite+%7C+ZAP;Building+recon+%26+SIEM+tooling+in+Python;MCA+@+Dayananda+Sagar+University" alt="typing" />
+  </a>
+
+  <p>
+    <a href="https://mxnojx4.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-38C2FF?style=for-the-badge&logo=githubpages&logoColor=black" /></a>
+    <a href="https://linkedin.com/in/manoj-2k4"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:manoj2k04s@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <img src="https://komarev.com/ghpvc/?username=Mxnojx4&label=Profile+Views&color=38C2FF&style=for-the-badge" />
+  </p>
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+```yaml
+name:        Manoj Beeresh S
+role:        Aspiring Application Security Analyst
+studying:    MCA (2025-2027) @ Dayananda Sagar University, Bengaluru
+focus:       Web App & REST API security testing, vulnerability assessment
+frameworks:  OWASP Top 10, OWASP API Security Top 10
+currently:   Writing security labs, building recon & SIEM tooling
+interests:   VAPT, Bug Bounty, Secure Code Review
+```
+
+- 🔍 I find and report **IDOR/BOLA, broken auth, JWT flaws, SQLi, XSS, SSRF, CSRF** and business logic bugs
+- 📝 I document findings as clear, risk-prioritised reports with remediation steps
+- 🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, 2,700 pts
+- 🎯 **TryHackMe:** Top 10%, 50+ rooms completed
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages & Platforms**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,aws,docker,linux,kali,git,postman&theme=dark" />
 </p>
 
-## About me
-- 🎓 MCA student at Dayananda Sagar University
-- 🔭 Currently working on ...
-- 🌱 Learning ...
+**Security Tooling**
 
-## Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<p>
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLmap-1a1a1a?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FFUF-1a1a1a?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Semgrep-3DDC84?style=for-the-badge&logoColor=black" />
+  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
 </p>
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" />
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🛰️ **ReconX** | Scope-enforced CLI that automates authorised web/API recon (ports, TLS, cookies/CORS, content discovery, OpenAPI inventory) and produces OWASP-mapped, severity-rated reports. Includes unit tests and CI. | `Python` `CLI` `CI` |
+| 🔐 **API Security Assessment Framework** | Workflow for REST API testing (IDOR, auth bypass, CORS). Auto-generates test cases from OpenAPI/Swagger specs. | `Python` `OpenAPI` |
+| 🧠 **Sentinel-SIEM** | Mini-SIEM with a SOC dashboard for event monitoring, threat detection and incident investigation, with MITRE ATT&CK mapping and attack simulation. | `Python` `MITRE ATT&CK` |
+| 🤖 **AI-Based Threat Detection** | ML model that classifies network traffic as malicious or benign. | `Python` `ML` |
+
+<!-- TODO: link each project name to its repo, e.g. [ReconX](https://github.com/Mxnojx4/<repo-name>) -->
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Mxnojx4&show_icons=true&theme=tokyonight&hide_border=true&title_color=38C2FF&icon_color=38C2FF" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mxnojx4&layout=compact&theme=tokyonight&hide_border=true&title_color=38C2FF" />
+  <br/>
+  <img src="https://streak-stats.demolab.com?user=Mxnojx4&theme=tokyonight&hide_border=true&ring=38C2FF&fire=38C2FF&currStreakLabel=38C2FF" />
+</div>
+
+<br/>
+
+<!-- Snake: generated by the workflow in .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mxnojx4/Mxnojx4/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mxnojx4/Mxnojx4/output/github-contribution-grid-snake.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/Mxnojx4/Mxnojx4/output/github-contribution-grid-snake-dark.svg" width="100%" />
+</picture>
+
+---
+
+## 🧪 Practice & Learning
+
+`TryHackMe` · `Hack The Box` · `PortSwigger Web Security Academy` · `Root-Me` · `Hack The Site`
+
+📚 Certifications: **CSCU** (EC-Council) · **Junior Penetration Tester** path (TryHackMe) · Cybersecurity Professional Training (TheCyberHost)
+
+---
+
+<div align="center">
+  <i>"Find it. Prove it. Report it. Help fix it."</i>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:38C2FF&height=110&section=footer" width="100%" alt="footer" />
