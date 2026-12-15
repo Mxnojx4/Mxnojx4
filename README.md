@@ -19,19 +19,19 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name:        Manoj Beeresh S
-role:        Aspiring Application Security Analyst
+name:        Manoj S
+role:        Aspiring Application Security Learner
 studying:    MCA (2025-2027) @ Dayananda Sagar University, Bengaluru
-focus:       Web App & REST API security testing, vulnerability assessment
+focus:       Web App & API security testing, VAPT, Application Security
 frameworks:  OWASP Top 10, OWASP API Security Top 10
-currently:   Writing security labs, building recon & SIEM tooling
-interests:   VAPT, Bug Bounty, Secure Code Review
+currently:   Learning AppSec, Bug Bounty, Open for Global Opportunities
+interests:   VAPT, Bug Bounty, Secure Code Review, CTFs, Web Hacking
 ```
 
 - 🔍 I find and report **IDOR/BOLA, broken auth, JWT flaws, SQLi, XSS, SSRF, CSRF** and business logic bugs
 - 📝 I document findings as clear, risk-prioritised reports with remediation steps
-- 🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, 2,700 pts
-- 🎯 **TryHackMe:** Top 10%, 50+ rooms completed
+- 🏁 **TCS HackQuest S11 (Round 1):** solved 11/14 challenges, Scoring 2,700 pts
+- 🎯 **TryHackMe:** Top 5%, 50+ rooms completed, 187 Day Streak
 
 ---
 
